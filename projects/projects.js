@@ -1,6 +1,24 @@
 // 项目数据配置
 export const projects = [
     {
+        "id": "land-a-job",
+        "title": "Land a Job",
+        "description": "本地优先、Agent 原生的求职流水线：目标公司 → JD 匹配度 → 简历定制 → 投递 → 跟进 → 面试 → Offer 全流程，数据存于本机 SQLite，应用本身零模型调用，AI 生成内容需带 skill 溯源；提供 40+ MCP 工具与 10 个 agent skills，中英双语界面。",
+        "image": "./projects/assets/land-a-job-preview.webp",
+        "tech": [
+        "TypeScript",
+        "React 19",
+        "Fastify",
+        "SQLite",
+        "MCP",
+        "Vite",
+        "Tailwind CSS 4",
+        "Node.js"
+        ],
+        "demoUrl": "https://dada-liu.github.io/land-a-job/",
+        "githubUrl": "https://github.com/Dada-liu/land-a-job"
+    },
+    {
         "id": "hotpot-agent",
         "title": "HotPot Agent",
         "description": "基于 Node + TypeScript 的 code agent，pnpm monorepo 实现 main / worker / task 三层编排与分层模型路由，支持 plan 审批、三档权限与 steer/queue 双队列，会话以 JSONL 日志为唯一事实源，提供 CLI 和 React Web 端。",
