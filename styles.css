@@ -719,46 +719,6 @@ html:not([data-theme="light"]) .theme-toggle .icon-sun {
     box-shadow: var(--shadow), var(--glow);
 }
 
-/* Skills Section */
-.skills-container {
-    display: flex;
-    flex-direction: column;
-    gap: 30px;
-}
-
-.skill-category h3 {
-    color: var(--text);
-    margin-bottom: 20px;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-    font-size: 0.875rem;
-}
-
-.skill-tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-}
-
-.skill-tag {
-    background: var(--surface);
-    color: var(--text-2);
-    padding: 8px 16px;
-    border-radius: 20px;
-    font-size: 0.875rem;
-    font-weight: 500;
-    transition: all 0.2s ease;
-    border: 1px solid var(--border);
-}
-
-.skill-tag:hover {
-    background: var(--accent-soft);
-    color: var(--accent);
-    transform: translateY(-1px);
-    border-color: var(--accent);
-}
-
 /* Projects Section */
 .projects-grid {
     display: grid;

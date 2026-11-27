@@ -443,7 +443,7 @@ function setActiveNav(sectionId) {
 
 // 滚动监听 — 高亮当前可见区块对应的导航项
 function initScrollSpy() {
-    const sectionIds = ['about', 'skills', 'projects', 'blog', 'contact'];
+    const sectionIds = ['about', 'projects', 'blog', 'contact'];
     let scheduled = false;
 
     function update() {

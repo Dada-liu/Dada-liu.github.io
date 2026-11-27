@@ -36,11 +36,10 @@ my-github-pages/
 
 ### 主要功能模块
 1. **About** - 个人介绍
-2. **Skills** - 技能展示
-3. **Projects** - 项目展示
-4. **Blog** - 博客文章列表
-5. **Experience** - 工作经历
-6. **Contact** - 联系方式
+2. **Projects** - 项目展示
+3. **Blog** - 博客文章列表
+4. **Experience** - 工作经历
+5. **Contact** - 联系方式
 
 ### 添加新博客文章
 在 `script.js` 的 `blogPosts` 数组中添加新配置：
