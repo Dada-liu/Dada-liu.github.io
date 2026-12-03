@@ -1,6 +1,25 @@
 // 项目数据配置
 export const projects = [
     {
+        "id": "hotpot-health-family",
+        "title": "hotpot 健康家",
+        "description": "本地优先的家庭健康档案：体检报告、门诊病历、化验单与费用清单统一归档，能查指标趋势、能带引用问答，每个结论都可回链到原报告页码；数据默认只存本机，不登录云账号、不做遥测。",
+        "image": "./projects/assets/hotpot-health-family-preview.webp",
+        "tech": [
+        "Vue 3",
+        "TypeScript",
+        "Vite",
+        "FastAPI",
+        "PostgreSQL",
+        "pgvector",
+        "LangGraph",
+        "RapidOCR",
+        "Docker Compose"
+        ],
+        "demoUrl": "https://dada-liu.github.io/hotpot-health-family/",
+        "githubUrl": "https://github.com/Dada-liu/hotpot-health-family"
+    },
+    {
         "id": "land-a-job",
         "title": "Land a Job",
         "description": "本地优先、Agent 原生的求职流水线：目标公司 → JD 匹配度 → 简历定制 → 投递 → 跟进 → 面试 → Offer 全流程，数据存于本机 SQLite，应用本身零模型调用，AI 生成内容需带 skill 溯源；提供 40+ MCP 工具与 10 个 agent skills，中英双语界面。",
